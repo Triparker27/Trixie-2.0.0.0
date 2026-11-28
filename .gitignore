@@ -1,0 +1,28 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+publish/
+*.log
+
+# NuGet
+*.nupkg
+packages/
+
+# Other
+.vscode/
+*.pdb
+*.writing~
+Thumbs.db
+.DS_Store
+
+# Not part of the app
+slide_panel.py
