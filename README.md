@@ -5,7 +5,7 @@ Write pages, drop in ready-made elements, preview instantly, and open the live r
 
 <!-- Add a screenshot here: ![Trixie](docs/screenshot.png) -->
 
-Full guide with every feature, shortcut and tip: [docs/Trixie-2.0.0.0-Guide.pdf](docs/Trixie-2.0.0.0-alpha-Patch-Notes.pdf)
+Full guide with every feature, shortcut and tip: [docs/Trixie-2.0.0.0-alpha-Patch-Notes.pdf](docs/Trixie-2.0.0.0-alpha-Patch-Notes.pdf)
 
 ## How it works
 
