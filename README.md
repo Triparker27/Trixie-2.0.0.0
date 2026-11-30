@@ -1,6 +1,6 @@
 # Trixie
 
-**Early access, version 2.0.0.0.** A Dreamweaver-style HTML and CSS editor for Windows.
+**Early access, version 2.0.0.0.** An HTML, CSS and TypeScript editor for Windows.
 Write pages, drop in ready-made elements, preview instantly, and open the live result on your phone.
 
 <!-- Add a screenshot here: ![Trixie](docs/screenshot.png) -->
